@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+sqlalchemy
+psycopg[binary]
+redis
+python-dotenv
+langchain
+langchain-openai
+langgraph
+llama-index
+llama-index-vector-stores-milvus
+pymilvus
+httpx
+pytest

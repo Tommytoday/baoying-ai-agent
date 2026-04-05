@@ -1,0 +1,45 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft Yahei", sans-serif;
+  background: #f5f8ff;
+}
+
+.container {
+  max-width: 860px;
+  margin: 20px auto;
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.chat-box {
+  min-height: 320px;
+  border: 1px solid #d8e1f0;
+  border-radius: 8px;
+  padding: 12px;
+  margin: 12px 0;
+  background: #fbfcff;
+}
+
+.message-item {
+  margin-bottom: 8px;
+  line-height: 1.5;
+}
+
+.toolbar {
+  display: flex;
+  gap: 10px;
+}
+
+.toolbar input {
+  flex: 1;
+  padding: 10px;
+}
+
+.toolbar button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #246bff;
+  color: #fff;
+}

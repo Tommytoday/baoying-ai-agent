@@ -1,0 +1,21 @@
+{
+  "name": "baoying-agent-taro",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev:weapp": "taro build --type weapp --watch",
+    "build:weapp": "taro build --type weapp"
+  },
+  "dependencies": {
+    "@tarojs/components": "^3.6.31",
+    "@tarojs/runtime": "^3.6.31",
+    "@tarojs/taro": "^3.6.31",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@tarojs/cli": "^3.6.31",
+    "@tarojs/webpack5-runner": "^3.6.31",
+    "typescript": "^5.6.3"
+  }
+}
